@@ -2,12 +2,13 @@ The Top, Left, Height and Width properties hold the coordinates and values to po
 
 Examples:
 
-    Control(ControlID).Top = 10
-    Control(ControlID).Left = 10
-    Control(ControlID).Width = 100
-    Control(ControlID).Height = 23
+    Control(Button1).Top = 10
+    Control(Button1).Left = 10
+    Control(Button1).Width = 100
+    Control(Button1).Height = 23
 
 ## Controls that use Position and size properties:
+* [[Form]] (Size only)
 * [[Button]]
 * [[Label]]
 * [[Textbox]]
