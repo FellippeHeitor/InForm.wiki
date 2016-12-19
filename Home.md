@@ -10,7 +10,7 @@ The basic interface consists of a toolbox with all the controls you can add to y
 # Controls
 The following controls are available in this first beta:
 
-* Button
+* [[Button]]
 * Label
 * Textbox
 * Checkbox
