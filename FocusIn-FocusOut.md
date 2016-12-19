@@ -1,0 +1,13 @@
+The FocusIn event occurs when a control gains focus. The FocusOut event is triggered when a control loses focus.
+
+If another control had focus when a FocusIn event is triggered, a FocusOut event occurs first for such control.
+
+## Controls that respond to FocusIn/FocusOut events:
+* [[Button]]
+* [[Textbox]]
+* [[Checkbox]]
+* [[Radio button]]
+* [[List]]
+* [[Dropdown list]]
+* [[Track bar/Slider]]
+* [[Progress bar]]
