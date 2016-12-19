@@ -12,10 +12,10 @@ Caption, Text and Tool tip properties are separate arrays, and must be used as f
 
 Changes to properties are usually applied immediately, but you will eventually need to request [[__UI_ForceRedraw]].
 
-* [[Top]]
-* [[Left]]
-* [[Width]]
-* [[Height]]
+* [[Top|Position and size]]
+* [[Left|Position and size]]
+* [[Width|Position and size]]
+* [[Height|Position and size]]
 * [[Stretch]]
 * [[Font]]
 * [[BackColor]]
