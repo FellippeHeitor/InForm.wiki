@@ -7,10 +7,10 @@ Buttons can be clicked to trigger form actions. Most dialogs have an 'Ok' or 'Sa
 * [[FocusIn/FocusOut]]
 * [[KeyPress]]
 
-##Methods
+##[[Methods]]
 * [[LoadImage]]
 
-##Properties editable at runtime
+##[[Properties]] editable at runtime
 * [[Caption]]
 * [[Top/Left/Width/Height|Position and size]]
 * [[Font]]
