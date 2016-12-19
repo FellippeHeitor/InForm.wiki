@@ -1,0 +1,17 @@
+Buttons can be clicked to trigger form actions. Most dialogs have an 'Ok' or 'Save' button as well as a 'Cancel' or 'Close' button.
+
+##Events
+* Click
+* MouseDown/MouseUp
+* MouseEnter/MouseLeave
+* FocusIn/FocusOut
+* KeyPress
+
+##Methods
+LoadImage
+
+##Properties editable at runtime
+* Caption
+* Top/Left/Width/Height
+* Font
+* Tool tip
