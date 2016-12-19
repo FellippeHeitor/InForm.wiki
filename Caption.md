@@ -1,4 +1,4 @@
-Captions hold the text that is shown to the user. They are accessible via an array of variable width STRINGs, using the control's ID:
+Captions hold the text that is shown to the user on a control. They are accessible via an array of variable width STRINGs, using the control's ID:
 
     Caption(ControlID) = "Caption contents"
 
