@@ -11,13 +11,13 @@ The basic interface consists of a toolbox with all the controls you can add to y
 The following controls are available in this first beta:
 
 * [[Button]]
-* Label
-* Textbox
-* Checkbox
-* Radio button
-* List
-* Dropdown list
-* Track bar/Slider
-* Progress bar
-* Picture box
-* Frame
+* [[Label]]
+* [[Textbox]]
+* [[Checkbox]]
+* [[Radio button]]
+* [[List]]
+* [[Dropdown list]]
+* [[Track bar/Slider]]
+* [[Progress bar]]
+* [[Picture box]]
+* [[Frame]]
