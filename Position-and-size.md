@@ -5,7 +5,7 @@ The Top, Left, Height and Width properties hold the coordinates and values to po
     Control(ControlID).Width = 100
     Control(ControlID).Height = 23
 
-## Controls that use the caption property:
+## Controls that use Position and size properties:
 * [[Button]]
 * [[Label]]
 * [[Textbox]]
