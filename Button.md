@@ -12,6 +12,6 @@ Buttons can be clicked to trigger form actions. Most dialogs have an 'Ok' or 'Sa
 
 ##Properties editable at runtime
 * [[Caption]]
-* [[Top/Left/Width/Height]]
+* [[Top/Left/Width/Height|Position and size]]
 * [[Font]]
 * [[Tool tip]]
