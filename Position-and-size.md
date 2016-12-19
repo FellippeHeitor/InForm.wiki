@@ -8,7 +8,7 @@ Examples:
     Control(Button1).Height = 23
 
 ## Controls that use Position and size properties:
-* [[Form]] (Size only)
+* [[Form]] (size only)
 * [[Button]]
 * [[Label]]
 * [[Textbox]]
