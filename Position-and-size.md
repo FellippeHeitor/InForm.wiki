@@ -7,7 +7,7 @@ Examples:
     Control(Button1).Width = 100
     Control(Button1).Height = 23
 
-## Controls that use Position and size properties:
+## Controls that use position and size properties:
 * [[Form]] (size only)
 * [[Button]]
 * [[Label]]
