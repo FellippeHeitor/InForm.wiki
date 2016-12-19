@@ -1,5 +1,7 @@
 The Font property holds the handle of the loaded font associated with a control. It must be set using the [[SetFont]] method and must not be directly manipulated with QB64's builtin font commands.
 
+Syntax:
+
     Control(ControlID).Font = SetFont(FontName$, FontSize%, Attributes$)
 
 * FontName$ must reference a font file. Only TTF fonts are accepted.
@@ -11,8 +13,10 @@ The Font property holds the handle of the loaded font associated with a control.
 
 You can also use QB64's builtin fonts (_FONT 16 or _FONT 8). To do so, specify only the FontSize% parameter:
 
-    Control(ControlID).Font = SetFont("", 8, "")
-    Control(ControlID).Font = SetFont("", 16, "")
+Examples:
+
+    Control(Label1).Font = SetFont("", 8, "")
+    Control(Label2).Font = SetFont("", 16, "")
 
 To specify a font at design time, use the following syntax in the editor:
 
