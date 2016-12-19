@@ -4,6 +4,12 @@ Syntax:
 
     Control(ControlID).Property = Value
 
+Caption, Text and Tool tip properties are separate arrays, and must be used as follows:
+
+    Caption(ControlID) = "Desired Caption"
+    Text(ControlID) = "Desired Text"
+    ToolTip(ControlID) = "Desired Tool tip"
+
 * [[Top]]
 * [[Left]]
 * [[Width]]
