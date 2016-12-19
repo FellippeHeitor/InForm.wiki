@@ -10,6 +10,8 @@ Caption, Text and Tool tip properties are separate arrays, and must be used as f
     Text(ControlID) = "Desired Text"
     ToolTip(ControlID) = "Desired Tool tip"
 
+Changes to properties are usually applied immediately, but you will eventually need to request [[__UI_ForceRedraw]].
+
 * [[Top]]
 * [[Left]]
 * [[Width]]
