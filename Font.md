@@ -18,7 +18,7 @@ To specify a font at design time, use the following syntax in the editor:
 
     fontfile*attributes*size
 
-The default font for controls is:
+The default font for new controls is:
 
      segoeui.ttf**12
 
