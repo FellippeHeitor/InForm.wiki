@@ -2,3 +2,4 @@
 
 * [[__UI_ForceRedraw]]
 * [[__UI_KeyHit]]
+* [[__CtrlIsDown|Keyboard modifiers]], [[ShiftIsDown|Keyboard modifiers]], [[AltIsDown|Keyboard modifiers]]
