@@ -1,4 +1,4 @@
-The Font property holds the handle of the loaded font associated with a control. It must be set using the [[SetFont]] method and must not be directly manipulated with QB64's builtin font commands.
+The Font property holds the handle of the loaded font associated with a control. It must be set using the [[SetFont|Font#setfont-method]] method and must not be directly manipulated with QB64's builtin font commands.
 
 ##SetFont method
 
