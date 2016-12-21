@@ -11,6 +11,8 @@ Labels are used to display information to the user.
 * [[SetCaption]]
 
 ###[[Properties]] editable at runtime
+* [[Align]]
+* [[VAlign]]
 * [[Caption]]
 * [[Top/Left/Width/Height|Position and size]]
 * [[Font]]
