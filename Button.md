@@ -9,6 +9,7 @@ Buttons can be clicked to trigger form actions. Most dialogs have an 'Ok' or 'Sa
 
 ###[[Methods]]
 * [[LoadImage]]
+* [[SetCaption]]
 
 ###[[Properties]] editable at runtime
 * [[Caption]]
