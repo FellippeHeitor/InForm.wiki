@@ -2,4 +2,4 @@
 
     __UI_ForceRedraw = True
 
-It's automatically set back to False after the next form repaint is executed.
+It's automatically set back to [[False|Constants]] after the next form repaint is executed.
