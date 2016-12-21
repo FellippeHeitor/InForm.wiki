@@ -2,4 +2,5 @@ The TextChanged event is triggered whenever a textbox control is edited by the u
 
 ####See also:
 [[KeyPress]] event
+
 [[Caption]] property
