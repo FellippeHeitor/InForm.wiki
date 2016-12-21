@@ -2,6 +2,8 @@ Captions hold the text that is shown to the user on a control. They are accessib
 
     Caption(ControlID) = "Caption contents"
 
+To add a hot-key indicator to a caption, use the [[SetCaption]] method.
+
 ## Controls that use the caption property:
 * [[Button]]
 * [[Label]]
