@@ -6,8 +6,6 @@ At design time, if you set the WordWrap property to [[True|Constants]], you can 
 * [[Click|Mouse events#click]]
 * [[MouseDown/MouseUp|Mouse events#mousedownmouseup]]
 * [[MouseEnter/MouseLeave|Mouse events#mouseentermouseleave]]
-* [[FocusIn/FocusOut|Focus events]]
-* [[KeyPress]]
 
 ###[[Methods]]
 * [[SetCaption]]
@@ -15,6 +13,7 @@ At design time, if you set the WordWrap property to [[True|Constants]], you can 
 ###[[Properties]] editable at runtime
 * [[Align]]
 * [[VAlign]]
+* [[HasBorder]]
 * [[Caption]]
 * [[Top/Left/Width/Height|Position and size]]
 * [[Font]]
@@ -22,4 +21,5 @@ At design time, if you set the WordWrap property to [[True|Constants]], you can 
 * [[Tool tip]]
 * [[ForeColor]]
 * [[Disabled]]
+* [[BackStyle]]
 * [[Hidden]]
