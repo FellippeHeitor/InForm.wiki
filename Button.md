@@ -2,7 +2,7 @@ Buttons can be clicked to trigger form actions. Most dialogs have an 'Ok' or 'Sa
 
 ###[[Events]]
 * [[Click|Mouse events]]
-* [[MouseDown/MouseUp|Mouse events]]
+* [[MouseDown/MouseUp|Mouse events#mousedownmouseup]]
 * [[MouseEnter/MouseLeave|Mouse events]]
 * [[FocusIn/FocusOut|Focus events]]
 * [[KeyPress]]
