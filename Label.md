@@ -12,7 +12,7 @@ At design time, if you set the WordWrap property to [[True|Constants]], you can 
 
 ###[[Properties]] editable at runtime
 * [[Align]]
-* [[VAlign]]
+* [[VAlign|Align]]
 * [[HasBorder]]
 * [[Caption]]
 * [[Top/Left/Width/Height|Position and size]]
