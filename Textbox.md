@@ -2,7 +2,7 @@ TextBox controls are used to receive text input from the user.
 
 With the PasswordField property you can mask the text typed by the user using Unicode character ● (UTF-8 e2978f).
 
-To read what was typed, use the Text() array:
+To read back what was typed, use the [[Text]]() array:
 
     Var$ = Text(ControlID)
 
