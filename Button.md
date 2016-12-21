@@ -1,10 +1,10 @@
 Buttons can be clicked to trigger form actions. Most dialogs have an 'Ok' or 'Save' button as well as a 'Cancel' or 'Close' button but this is not mandatory, of course.
 
 ###[[Events]]
-* [[Click]]
-* [[MouseDown/MouseUp]]
-* [[MouseEnter/MouseLeave]]
-* [[FocusIn/FocusOut]]
+* [[Click|Mouse events]]
+* [[MouseDown/MouseUp|Mouse events]]
+* [[MouseEnter/MouseLeave|Mouse events]]
+* [[FocusIn/FocusOut|Focus events]]
 * [[KeyPress]]
 
 ###[[Methods]]
