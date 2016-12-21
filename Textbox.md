@@ -24,7 +24,7 @@ The Caption property can be used to display a caption inside the textbox. The ca
 * [[WordWrap]]
 * [[PasswordField]]
 * [[Tool tip]]
-* [[ForeColor]]
+* [[Color properties]]
 * [[Disabled]]
 * [[BackStyle]]
 * [[Hidden]]
