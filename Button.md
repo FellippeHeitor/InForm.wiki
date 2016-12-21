@@ -16,6 +16,6 @@ Buttons can be clicked to trigger actions.
 * [[Top/Left/Width/Height|Position and size]]
 * [[Font]]
 * [[Tool tip]]
-* [[ForeColor]]
+* [[Color properties]]
 * [[Disabled]]
 * [[Hidden]]
