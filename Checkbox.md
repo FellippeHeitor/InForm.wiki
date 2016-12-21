@@ -21,3 +21,4 @@ At design time, you can set its [[Value]] property to -1 to have it saved with a
 * [[Disabled]]
 * [[BackStyle]]
 * [[Hidden]]
+* [[Value]]
