@@ -1,7 +1,7 @@
 Methods are SUBs or FUNCTIONs that change how controls behave or complement their functionality.
 
 * SUB [[LoadImage]]
-* FUNCTION [[SetFont]]
+* FUNCTION [[SetFont|Font#setfont-method]]
 * SUB [[SetCaption]]
 * SUB [[SetRadioButtonValue]]
 
