@@ -1,4 +1,4 @@
-Buttons can be clicked to trigger form actions. Most dialogs have an 'Ok' or 'Save' button as well as a 'Cancel' or 'Close' button but this is not mandatory, of course.
+Buttons can be clicked to trigger actions.
 
 ###[[Events]]
 * [[Click|Mouse events#click]]
