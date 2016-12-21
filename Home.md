@@ -16,7 +16,7 @@ The following controls are available in this first beta:
 * [[Checkbox]]
 * [[Radio button]]
 * [[List]]
-* [[Dropdown list]]
+* [[Dropdown list|List]]
 * [[Track bar/Slider]]
 * [[Progress bar]]
 * [[Picture box]]
