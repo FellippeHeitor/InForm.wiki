@@ -7,7 +7,7 @@ In the beginning of the .bas program that InForm generates, you will see the fol
     ': Fellippe Heitor, 2016 - fellippe@qb64.org - @fellippeheitor
     '-----------------------------------------------------------
 
-    ': Controls' IDs: ------------------------------------------------------------------
+    ': Controls' IDs: ------------------------------------------
     DIM SHARED Form1 AS LONG
     DIM SHARED Button1 AS LONG
 
