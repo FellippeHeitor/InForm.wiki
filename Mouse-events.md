@@ -1,6 +1,7 @@
+#Click
 Click events are triggered when a control is active, visible and the user presses the left mouse button while hovering a control and releases the button while still hovering the same control.
 
-##Controls that respond to Click events:
+##Controls that respond to mouse events:
 * [[Button]]
 * [[Label]]
 * [[Textbox]]
