@@ -6,11 +6,11 @@ Methods are SUBs or FUNCTIONs that change how controls behave or complement thei
 * SUB [[SetRadioButtonValue]]
 
 **Listbox and Dropdown List specific**
-* SUB [[AddItem]]
-* SUB [[RemoveItem]]
-* SUB [[ResetList]]
-* SUB [[ReplaceItem]]
-* FUNCTION [[GetItem]]
+* SUB [[AddItem|List methods]]
+* SUB [[RemoveItem|List methods]]
+* SUB [[ResetList|List methods]]
+* SUB [[ReplaceItem|List methods]]
+* FUNCTION [[GetItem|List methods]]
 
 ### Helper functions
 
