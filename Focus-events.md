@@ -1,4 +1,6 @@
-The FocusIn event occurs when a control gains focus. The FocusOut event is triggered when a control loses focus.
+The FocusIn event occurs when a control gains focus.
+
+The FocusOut event is triggered when a control loses focus.
 
 If another control had focus when a FocusIn event is triggered, a FocusOut event occurs first for such control.
 
