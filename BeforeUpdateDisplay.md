@@ -1,0 +1,1 @@
+The BeforeUpdateDisplay event is triggered at around 30fps, right before you form is repainted.
