@@ -8,6 +8,8 @@ You can draw directly onto a PictureBox's surface using QB64's drawing commands:
     _DEST 0
     Control(ControlID).PreviousValue = 0 'This line will trigger an update/refresh to the control
 
+A good place to add code that updates a PictureBox's software drawing is the BeforeUpdateDisplay event handler (SUB __UI_BeforeUpdateDisplay), as it is run before every form repaint.
+
 ###[[Events]]
 * [[Click|Mouse events#click]]
 * [[MouseDown/MouseUp|Mouse events#mousedownmouseup]]
