@@ -10,7 +10,7 @@ Events are SUBs that are triggered after the controls in your form are manipulat
 * [[ValueChanged]]
 
 ####Other
-* [[__UI_BeforeInit]]
+* [[BeforeInit]]
 * [[OnLoad]]
 * [[BeforeUpdateDisplay]]
 * [[BeforeUnload]]
