@@ -6,6 +6,8 @@ To add a new Menu Item, go to Insert menu and choose "Menu Item". You can also a
 
 Menus colors are based on the main form, so they will change accordingly when you edit the main form's color properties.
 
+
+####Techniques
 * Add hot-key shortcuts using the [[SetCaption]] (or at design time in the Editor) by adding an ampersand before the desired letter ("&File", "E&xit").
 * Add a separator by finishing the item before the desired separator position with a hyphen ("Save &as...-")
 * Menu items can have an icon (must be a regular image, not an .ico file though). Just select the "Image file" property in the editor and enter an image file name. It'll be instantly loaded and shown. (in code you must use the [[LoadImage]] method).
