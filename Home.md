@@ -21,3 +21,4 @@ The following controls are available in this first beta:
 * [[Progress bar]]
 * [[Picture box]]
 * [[Frame]]
+* [[Menus]]
