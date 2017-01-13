@@ -1,4 +1,6 @@
-Captions hold the text that is shown to the user on a control. They are accessible via an array of variable width STRINGs, using the control's ID:
+Captions hold the text that is shown to the user on a control. For [[Textbox]] controls, a caption is displayed while the text field is still empty, serving as an indicator of the expected field content.
+
+Captions are accessible via an array of variable width STRINGs, using the control's ID:
 
     Caption(ControlID) = "Caption contents"
 
