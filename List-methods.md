@@ -1,4 +1,4 @@
-[[List]] and [[Dropdown list]] controls' items are stored in the control's Text property, but they must be manipulated by using the following methods, because they also update important internal variables used to display the control:
+[[List]] and [[List|Dropdown list]] controls' items are stored in the control's Text property, but they must be manipulated by using the following methods, because they also update important internal variables used to display the control:
 
 ##SUB AddItem
 Adds a new item to the end of the list.
