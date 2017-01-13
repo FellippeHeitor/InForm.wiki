@@ -10,6 +10,6 @@ If another control had focus when a FocusIn event is triggered, a FocusOut event
 * [[Checkbox]]
 * [[Radio button]]
 * [[List]]
-* [[Dropdown list]]
+* [[Dropdown list|List]]
 * [[Track bar/Slider]]
 * [[Progress bar]]
