@@ -7,4 +7,4 @@ The Textbox control won't accept more characters than the total number of placeh
 The [[Text]]() array holds the formatted output. Use the **RawText$** method to read only the user input values.
 
     a$ = Text(TextBox1) 'an example output using the mask above would be "555-7038"
-    b$ = RawText$(TextBox1) 'the sample output above would be returned as "5557038"]
+    b$ = RawText$(TextBox1) 'the sample output above would be returned as "5557038"
