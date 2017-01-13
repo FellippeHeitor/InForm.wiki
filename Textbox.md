@@ -1,6 +1,8 @@
 TextBox controls are used to receive text input from the user.
 
-With the PasswordField property you can mask the text typed by the user using Unicode character ● (UTF-8 e2978f).
+With the PasswordField property you can hide the text typed by the user using Unicode character ● (UTF-8 e2978f).
+
+With the [[Mask]]() array you can define a numeric input mask for the text field.
 
 To read back what was typed, use the [[Text]]() array:
 
@@ -13,6 +15,9 @@ The Caption property can be used to display a caption inside the textbox. The ca
 * [[MouseDown/MouseUp|Mouse events#mousedownmouseup]]
 * [[MouseEnter/MouseLeave|Mouse events#mouseentermouseleave]]
 * [[TextChanged]]
+
+###[[Methods]]
+* [[RawText$|Mask]]
 
 ###[[Properties]] editable at runtime
 * [[Align]]
