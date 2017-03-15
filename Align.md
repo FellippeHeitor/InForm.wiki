@@ -4,6 +4,6 @@ The **Align** property determines whether the contents of a control will be hori
 
 The **VAlign** property determines whether the contents of a label will be vertically aligned to the top, middle or bottom.
 
-#Apply to:
+# Apply to:
 * [[Label]]
 * [[Menu]]
