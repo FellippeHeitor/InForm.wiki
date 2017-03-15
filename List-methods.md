@@ -1,26 +1,26 @@
 [[List]] and [[Dropdown list|List]] controls' items are stored in the control's Text property, but they must be manipulated by using the following methods, because they also update important internal variables used to display the control:
 
-##SUB AddItem
+## SUB AddItem
 Adds a new item to the end of the list.
 
     AddItem ControlID, "Item"
 
-##SUB RemoveItem
+## SUB RemoveItem
 Removes the item specified.
 
     RemoveItem ControlID, ItemIndexToRemove%
 
-##SUB ResetList
+## SUB ResetList
 Erases all list items.
 
     ResetList ControlID
 
-##SUB ReplaceItem
+## SUB ReplaceItem
 Replaces the text of the specified item with the new one provided.
 
     ReplaceItem ControlID, ItemIndexToReplace%, "New item"
 
-##FUNCTION GetItem
+## FUNCTION GetItem
 Returns an item's contents.
 
     DesiredItem$ = GetItem$(ControlID, ItemIndexToRead%)
