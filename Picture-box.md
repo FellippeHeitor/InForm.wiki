@@ -2,7 +2,7 @@ A PictureBox control can be used to display a static image file on a form. Alter
 
 A PictureBox control will mantain a loaded image's aspect ratio if resized by the corner handles.
 
-#####Using PictureBox as a drawing surface
+##### Using PictureBox as a drawing surface
 You can draw directly onto a PictureBox's surface using QB64's drawing commands:
 
     _DEST Control(ControlID).HelperCanvas
@@ -18,15 +18,15 @@ Code showcasing the technique:
 * **Maze generator** http://www.qb64.net/forum/index.php?topic=14003.msg121304#msg121304
 * **Fireworks** http://www.qb64.net/forum/index.php?topic=13993.msg121186#msg121186
 
-###[[Events]]
+### [[Events]]
 * [[Click|Mouse events#click]]
 * [[MouseDown/MouseUp|Mouse events#mousedownmouseup]]
 * [[MouseEnter/MouseLeave|Mouse events#mouseentermouseleave]]
 
-###[[Methods]]
+### [[Methods]]
 * [[LoadImage]]
 
-###[[Properties]] editable at runtime
+### [[Properties]] editable at runtime
 * [[Top/Left/Width/Height|Position and size]]
 * [[Tool tip]]
 * [[Hidden]]
