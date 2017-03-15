@@ -1,17 +1,17 @@
 Buttons can be clicked to trigger actions.
 
-###[[Events]]
+### [[Events]]
 * [[Click|Mouse events#click]]
 * [[MouseDown/MouseUp|Mouse events#mousedownmouseup]]
 * [[MouseEnter/MouseLeave|Mouse events#mouseentermouseleave]]
 * [[FocusIn/FocusOut|Focus events]]
 * [[KeyPress]]
 
-###[[Methods]]
+### [[Methods]]
 * [[LoadImage]]
 * [[SetCaption]]
 
-###[[Properties]] editable at runtime
+### [[Properties]] editable at runtime
 * [[Caption]]
 * [[Top/Left/Width/Height|Position and size]]
 * [[Font]]
