@@ -4,20 +4,20 @@ You add items using the AddItem property. At design time you do so by changing t
 
 At design time, you can set its [[Value]] property to have an item saved preselected.
 
-###[[Events]]
+### [[Events]]
 * [[Click|Mouse events#click]]
 * [[MouseDown/MouseUp|Mouse events#mousedownmouseup]]
 * [[MouseEnter/MouseLeave|Mouse events#mouseentermouseleave]]
 * [[KeyPress]]
 
-###[[Methods]]
+### [[Methods]]
 * [[AddItem|List methods]]
 * [[RemoveItem|List methods]]
 * [[ResetList|List methods]]
 * [[ReplaceItem|List methods]]
 * [[GetItem|List methods]]
 
-###[[Properties]] editable at runtime
+### [[Properties]] editable at runtime
 * [[HasBorder]]
 * [[Caption]]
 * [[Top/Left/Width/Height|Position and size]]
