@@ -7,7 +7,7 @@ To add a new Menu Item, go to Insert menu and choose "Menu Item". You can also a
 Menus colors are based on the main form, so they will change accordingly when you edit the main form's color properties.
 
 
-####Techniques
+#### Techniques
 * Add hot-key shortcuts using the [[SetCaption]] (or at design time in the Editor) by adding an ampersand before the desired letter ("&File", "E&xit").
 * Add a separator by finishing the item before the desired separator position with a hyphen ("Save &as...-")
 * Menu items can have an icon (must be a regular image, not an .ico file though). Just select the "Image file" property in the editor and enter an image file name. It'll be instantly loaded and shown. (in code you must use the [[LoadImage]] method).
@@ -16,14 +16,14 @@ Menus colors are based on the main form, so they will change accordingly when yo
 * The last menu item can be aligned to the right on the menu bar. Just select it and choose "Right" in the "Text align" drop-down list.
 * After you've added a menu item or menu bar item you can reorder them by changing their z-order (Edit->Z-ordering).
 
-###[[Events]]
+### [[Events]]
 * [[Click|Mouse events#click]]
 
-###[[Methods]]
+### [[Methods]]
 * [[SetCaption]]
 * [[LoadImage]]
 
-###[[Properties]] editable at runtime
+### [[Properties]] editable at runtime
 * [[Align]]
 * [[Caption]]
 * [[Tool tip]]
