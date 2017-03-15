@@ -15,7 +15,7 @@ A good place to add code that updates a PictureBox's software drawing is the Bef
 ###### Examples
 Code showcasing the technique:
 * **Starfield** http://www.qb64.net/forum/index.php?topic=14008.msg121377#msg121377
-* **Maze generator** http://www.qb64.net/forum/index.php?topic=14003.msg121304#msg121304
+* **Maze generator** http://www.qb64.net/forum/index.php?topic=14003.msg121316#msg121316
 * **Fireworks** http://www.qb64.net/forum/index.php?topic=13993.msg121186#msg121186
 
 ### [[Events]]
