@@ -5,10 +5,9 @@ A PictureBox control will mantain a loaded image's aspect ratio if resized by th
 ##### Using PictureBox as a drawing surface
 You can draw directly onto a PictureBox's surface using QB64's drawing commands:
 
-    _DEST Control(ControlID).HelperCanvas
+    BeginDraw PictureBox1
     'Drawing code here
-    _DEST 0
-    Control(ControlID).PreviousValue = 0 'This line will trigger an update/refresh to the control
+    EndDraw PictureBox1
 
 A good place to add code that updates a PictureBox's software drawing is the BeforeUpdateDisplay event handler (SUB __UI_BeforeUpdateDisplay), as it is run before every form repaint.
 
@@ -25,6 +24,7 @@ Code showcasing the technique:
 
 ### [[Methods]]
 * [[LoadImage]]
+* [[BeginDraw/EndDraw|PictureBox Drawing]]
 
 ### [[Properties]] editable at runtime
 * [[Top/Left/Width/Height|Position and size]]
