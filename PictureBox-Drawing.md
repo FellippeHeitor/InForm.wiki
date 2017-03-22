@@ -5,4 +5,4 @@ You can use a PictureBox control as a drawing canvas and use all QB64 drawing co
     EndDraw PictureBox1
 
 #### See also:
-[[PictureBox]]
+[[Picture box]]
