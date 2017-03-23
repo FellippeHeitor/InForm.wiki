@@ -4,7 +4,7 @@ You can use a PictureBox control as a drawing canvas and use all QB64 drawing co
     'Drawing code goes here
     EndDraw PictureBox1
 
-A good place to add code that updates a PictureBox's software drawing is the BeforeUpdateDisplay event handler (SUB __UI_BeforeUpdateDisplay), as it is run before every form repaint.
+A good place to add code that updates a PictureBox's software drawing is the [[BeforeUpdateDisplay]] event handler (SUB __UI_BeforeUpdateDisplay), as it is run before every form repaint.
 
 ###### Examples
 Code showcasing the technique:
