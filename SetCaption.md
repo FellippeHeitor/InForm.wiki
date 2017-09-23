@@ -12,7 +12,7 @@ The ampersand symbol (&) is used to indicate that the following letter is going 
 
 You can use **\n** to add a line break in a caption and it'll be replaced with a CHR$(10). Line breaks only work with [[Label]] controls that have the [[WordWrap]] property set to [[True|Constants]].
 
-##Notes
+## Notes
 The SetCaption method can be bypassed altogether as you can manipulate the [[Caption]]() array directly, but by doing so the hot-key indicators won't be parsed.
 
     Caption(Button1) = "Your caption"
