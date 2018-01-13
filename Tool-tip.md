@@ -9,7 +9,7 @@ Tool tips are shown when the user hovers a control for longer than the preset ti
 * [[Checkbox]]
 * [[Radio button]]
 * [[List]]
-* [[Dropdown list]|List]
+* [[Dropdown list|List]]
 * [[Track bar/Slider|Track bar]]
 * [[Progress bar]]
 * [[Picture box]]
