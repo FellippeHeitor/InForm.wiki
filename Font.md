@@ -40,6 +40,6 @@ If you don't set a control's font property, it will inherit its container's font
 * [[Checkbox]]
 * [[Radio button]]
 * [[List]]
-* [[Dropdown list]]
+* [[Dropdown list|List]]
 * [[Progress bar]]
 * [[Frame]]
