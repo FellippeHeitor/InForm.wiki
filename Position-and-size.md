@@ -15,7 +15,7 @@ Examples:
 * [[Checkbox]]
 * [[Radio button]]
 * [[List]]
-* [[Dropdown list]]
+* [[Dropdown list|List]]
 * [[Track bar/Slider]]
 * [[Progress bar]]
 * [[Picture box]]
