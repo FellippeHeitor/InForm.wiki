@@ -1,4 +1,4 @@
-**Global variables** affect the drawing, input or event dispatcher routines. Their names always start with the **[[__UI_ prefix]]**.
+**Global variables** affect the drawing, input or event dispatcher routines. Their names always start with the [[UI prefix]].
 
 * [[__UI_ForceRedraw]]
 * [[__UI_KeyHit]]
