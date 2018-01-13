@@ -16,7 +16,7 @@ Examples:
 * [[Radio button]]
 * [[List]]
 * [[Dropdown list|List]]
-* [[Track bar/Slider]]
+* [[Track bar/Slider|Track bar]]
 * [[Progress bar]]
 * [[Picture box]]
 * [[Frame]]
