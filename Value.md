@@ -1,4 +1,4 @@
-Returns the Value of a control, according to the following list:
+Returns the Value of a control (and allows setting it), according to the following list:
 
 * [[List]], [[Dropdown List|List]]: Value indicates the selected item.
 * [[CheckBox]], [[Radio Button]], [[Menu item|Menus]]: Value indicates whether the button is checked ([[True|Constants]] or -1) or not ([[False|Constants]] or 0).
