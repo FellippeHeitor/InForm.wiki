@@ -13,6 +13,6 @@ The __UI_KeyHit variable can be modified to pass different values to the control
 * [[Checkbox]]
 * [[Radio button]]
 * [[List]]
-* [[Dropdown list]]
-* [[Track bar/Slider]]
+* [[Dropdown list|List]]
+* [[Track bar/Slider|Track bar]]
 * [[Progress bar]]
