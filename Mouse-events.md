@@ -21,3 +21,4 @@ By adding code to these two events, you can, for example, emulate a hovering eff
 * [[Progress bar]]
 * [[Picture box]]
 * [[Frame]]
+* [[Toggle Switch]]
