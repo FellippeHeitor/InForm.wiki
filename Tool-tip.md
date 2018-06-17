@@ -1,3 +1,7 @@
+<div align="center">
+<img src="https://www.qb64.org/inform/images/tooltip.png">
+</div>
+
 Tool tips are shown when the user hovers a control for longer than the preset time span and are used to give brief explanations of controls' assignments. They are accessible via an array of variable width STRINGs, using the control's ID:
 
     ToolTip(ControlID) = "Desired tool tip text"
@@ -14,3 +18,4 @@ Tool tips are shown when the user hovers a control for longer than the preset ti
 * [[Progress bar]]
 * [[Picture box]]
 * [[Frame]]
+* [[Toggle switch]]
