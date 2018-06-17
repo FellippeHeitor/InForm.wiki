@@ -24,7 +24,7 @@ The following controls are available as of Beta 8. Click their names below to re
 * [[Button]]
 * [[Label]]
 * [[Textbox]]
-* [[Numeric Textbox]]
+* [[NumericTextbox]]
 * [[Checkbox]]
 * [[Radio button]]
 * [[List]]
