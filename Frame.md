@@ -21,5 +21,4 @@ A Frame control serves as a container for other controls. At design time, drag c
 * [[Tool tip]]
 * [[Color properties]]
 * [[Disabled]]
-* [[BackStyle]]
 * [[Hidden]]
