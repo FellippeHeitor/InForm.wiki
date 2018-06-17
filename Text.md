@@ -10,4 +10,4 @@ Texts are accessible via an array of variable width STRINGs, using the control's
 * [[List]], [[Dropdown list|List]]: the Text property holds the list items, separated by CHR$(13). Use the [[List methods]] to manipulate those, instead of directly changing them.
 
 ## See also
-* [[Mask]]()
+* [[Mask]]
