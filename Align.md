@@ -6,4 +6,4 @@ The **VAlign** property determines whether the contents of a label will be verti
 
 ## Applies to:
 * [[Label]]
-* [[Menu]]
+* [[Menus]]
