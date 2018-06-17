@@ -1,6 +1,6 @@
 The [[global variable|Global variables]] __UI_KeepScreenHidden can be set to True if you don't want InForm to show the main form immediately, which is useful when your program needs to perform any startup routines before the main form can be displayed.
 
-In an [[BeforeInit]] event, set this variable to True to avoid showing the form immediately.
+In the [[BeforeInit]] event, set this variable to True to avoid showing the form immediately.
 
 **Caution**
 
