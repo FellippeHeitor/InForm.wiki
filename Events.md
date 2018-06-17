@@ -14,3 +14,4 @@ Events are SUBs that are triggered after the controls in your form are manipulat
 * [[OnLoad]]
 * [[BeforeUpdateDisplay]]
 * [[BeforeUnload]]
+* [[FormResized]]
