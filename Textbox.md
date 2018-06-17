@@ -36,4 +36,4 @@ The Caption property can be used to display a caption inside the textbox. The ca
 * [[Disabled]]
 * [[BackStyle]]
 * [[Hidden]]
-* [[Max]]
+* [[Min and Max]]
