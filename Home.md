@@ -9,6 +9,7 @@ The basic interface consists of a toolbox with all the controls you can add to y
 
 # Controls
 The following controls are available in this first beta:
+![](https://www.qb64.org/inform/images/UiEditor.png)
 
 * [[Button]]
 * [[Label]]
