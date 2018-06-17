@@ -13,3 +13,4 @@ If another control had focus when a FocusIn event is triggered, a FocusOut event
 * [[Dropdown list|List]]
 * [[Track bar/Slider|Track bar]]
 * [[Progress bar]]
+* [[Toggle Switch]]
