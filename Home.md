@@ -17,7 +17,9 @@ InForm Designer's interface consists of a toolbox with all the controls you can 
 # Controls
 The following controls are available as of Beta 8. Click their names below to read more about each one:
 
-![](https://www.qb64.org/inform/images/Controls.png)
+<div align="center">
+<img src="https://www.qb64.org/inform/images/Controls.png">
+</div>
 
 * [[Button]]
 * [[Label]]
