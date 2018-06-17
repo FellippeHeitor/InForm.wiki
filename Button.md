@@ -1,5 +1,9 @@
 Buttons can be clicked to trigger actions.
 
+<div align="center">
+<img src="https://www.qb64.org/inform/images/buttons.png">
+</div>
+
 ### [[Events]]
 * [[Click|Mouse events#click]]
 * [[MouseDown/MouseUp|Mouse events#mousedownmouseup]]
