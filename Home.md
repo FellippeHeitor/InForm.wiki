@@ -4,7 +4,7 @@ InForm's main goal is to generate event-driven QB64 applications. This means tha
 
 # Interface
 
-![](https://www.qb64.org/inform/images/UiEditor.png)
+![](https://www.qb64.org/inform/images/UiEditorb8.png)
 
 The basic interface consists of a toolbox with all the controls you can add to your form, a properties frame and a color mixer, which you can manipulate freely.
 
