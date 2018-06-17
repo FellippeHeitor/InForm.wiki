@@ -1,4 +1,4 @@
-The SetCaption methods changes a control's [[caption]] and parses for hot-key indicators.
+The SetCaption method changes a control's [[caption]] and parses for hot-key indicators.
 
 Syntax:
 
