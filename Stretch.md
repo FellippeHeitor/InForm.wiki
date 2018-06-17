@@ -1,1 +1,1 @@
-The Stretch property indicates that a loaded image will  be stretched to fit a [[PictureBox]] control's area. If not set to [[True|Constants]], the loaded image will be cropped if it's larger than the control's area.
+The Stretch property indicates that a loaded image will  be stretched to fit a [[Picture Box]] control's area. If not set to [[True|Constants]], the loaded image will be cropped if it's larger than the control's area.
