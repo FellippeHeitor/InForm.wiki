@@ -9,6 +9,7 @@ Read a Toggle switch control's current state with the .Value property (returns [
     state%% = Control(myToggleControlID).Value
 
 ### [[Events]]
+* [[ValueChanged]]
 * [[Click|Mouse events#click]]
 * [[MouseDown/MouseUp|Mouse events#mousedownmouseup]]
 * [[MouseEnter/MouseLeave|Mouse events#mouseentermouseleave]]
