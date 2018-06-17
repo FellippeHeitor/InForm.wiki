@@ -1,1 +1,0 @@
-The Max property indicates the maximum value that a control can manipulate ([[Track bar]], [[Progress bar]]) or the maximum number of characters a [[TextBox]] control can hold.

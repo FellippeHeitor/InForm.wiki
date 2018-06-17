@@ -1,0 +1,1 @@
+The Min and Max properties indicate the minimum and maximum values that a control can manipulate ([[Track bar]], [[Progress bar]]), maximum number of characters a [[TextBox]] control can hold or, for a [[NumericTextBox]] control, it can be used to set the min/max bounds for input validation.
