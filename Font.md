@@ -17,7 +17,7 @@ Examples:
     Control(Label1).Font = SetFont("", 8)
     Control(Label2).Font = SetFont("", 16)
 
-To specify a font at design time, select if from the list or specify the font file and separate the desired size with a comma. To type a font file name that's not on the list, right click the "Font" label and untick "Show system fonts list":
+To specify a font at design time, select it from the list or specify the font file and separate the desired size with a comma. To type a font file name that's not on the list, right click the "Font" label and untick "Show system fonts list":
 
 <div align="center">
 <img src="https://www.qb64.org/inform/images/fonts.png">
