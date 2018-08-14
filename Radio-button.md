@@ -12,7 +12,7 @@ At design time, you can set the [[Value]] property to [[True|Constants#boolean]]
 
     UserChoice%% = Control(ControlID).Value
 
-By using the SetCaption method, you can define a hot-key shortcut by placing an ampersand character before the letter you with to be assigned as a shortcut (Alt+letter) for your CheckBox control.
+By using the SetCaption method, you can define a hot-key shortcut by placing an ampersand character before the letter you wish to be assigned as a shortcut (Alt+letter) for your CheckBox control.
 
 To change the value of a RadioButton control to True at runtime, use the **SetRadioButtonValue** method, as that'll make sure to properly set the other RadioButton controls in the same container to False first:
 
