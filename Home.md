@@ -11,7 +11,7 @@
 InForm Designer's interface consists of a toolbox with all the controls you can add to your form, a list properties that are dynamically updated according to the currently selected control and a color mixer, which you use to send color data to the preview. The preview is loaded side-by-side with the editor and allows you to see in real time how your form is going to look after compiled.
 
 <div align="center">
-<img src="https://www.qb64.org/inform/images/UiEditorb8.png">
+<img src="http://www.qb64.org/inform/wp-content/uploads/2018/11/2018-11-08-22_49_44-InForm-Designer-Untitled.frm_.png">
 </div>
 
 # Controls
