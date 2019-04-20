@@ -23,3 +23,6 @@ Buttons can be clicked to trigger actions.
 * [[Color properties]]
 * [[Disabled]]
 * [[Hidden]]
+
+#### See also:
+* [[MessageBox Function]]
