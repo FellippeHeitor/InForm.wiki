@@ -22,3 +22,6 @@ By adding code to these two events, you can, for example, emulate a hovering eff
 * [[Picture box]]
 * [[Frame]]
 * [[Toggle Switch]]
+
+#### See also:
+* [[MessageBox Function]]
