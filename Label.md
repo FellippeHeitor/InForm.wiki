@@ -27,3 +27,6 @@ At design time, labels are automatically resized when you change their captions 
 * [[Disabled]]
 * [[BackStyle]]
 * [[Hidden]]
+
+#### See also:
+* [[MessageBox Function]]
