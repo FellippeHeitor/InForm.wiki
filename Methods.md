@@ -4,6 +4,7 @@ Methods are SUBs or FUNCTIONs that change how controls behave or complement thei
 * FUNCTION [[SetFont|Font#setfont-method]]
 * SUB [[SetCaption]]
 * SUB [[SetRadioButtonValue]]
+* SUB [[SetFocus]]
 
 **Listbox and Dropdown List specific**
 * SUB [[AddItem|List methods]]
