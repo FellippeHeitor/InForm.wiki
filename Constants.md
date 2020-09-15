@@ -18,7 +18,7 @@ The traditional way of having boolean variables in QB64 is by setting True = -1,
 * __UI_Middle
 * __UI_Bottom
 
-## [[MessageBox]]
+## [[MessageBox Function]]
 ### Buttons
 * MsgBox_OkOnly
 * MsgBox_OkCancel
