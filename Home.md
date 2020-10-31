@@ -6,6 +6,8 @@
 
 **InForm**'s main goal is to generate event-driven [**QB64**](https://www.qb64.org) applications. This means that you design a graphical user interface with interactive controls and then write the code to respond to such controls once they are manipulated.
 
+This wiki is a work in progress.
+
 # Interface
 
 InForm Designer's interface consists of a toolbox with all the controls you can add to your form, a list properties that are dynamically updated according to the currently selected control and a color mixer, which you use to send color data to the preview. The preview is loaded side-by-side with the editor and allows you to see in real time how your form is going to look after compiled.
