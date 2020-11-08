@@ -4,7 +4,7 @@ A TrackBar control presents the user with a draggable slider used to set a value
 <img src="https://www.qb64.org/inform/images/trackbar.png">
 </div>
 
-By setting the Interval property, you determine the number of ticks that will be displayed along the track. If you want an intermediary set of ticks, use the MinInterval property.
+By setting the Interval property, you determine the number of ticks that will be displayed along the track. If you want an intermediate set of ticks, use the MinInterval property.
 
 ### [[Events]]
 * [[ValueChanged]]
