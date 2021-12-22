@@ -1,7 +1,7 @@
 A Toggle switch control is ideal for settings that have an immediate effect or result.
 
 <div align="center">
-<img src="https://www.qb64.org/inform/images/toggle.png">
+<img src="https://inform.qb64.org/images/toggle.png">
 </div>
 
 Read a Toggle switch control's current state with the .Value property (returns [[True|Constants#Boolean]] or [[False|Constants#Boolean]]):

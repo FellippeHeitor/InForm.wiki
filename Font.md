@@ -20,7 +20,7 @@ Examples:
 To specify a font at design time, select it from the list or specify the font file and separate the desired size with a comma. To type a font file name that's not on the list, right click the "Font" label and untick "Show system fonts list":
 
 <div align="center">
-<img src="https://www.qb64.org/inform/images/fonts.png">
+<img src="https://inform.qb64.org/images/fonts.png">
 </div>
 
 Use a question mark (?) to specify multiple fonts. This is useful when you wish to specify replacement fonts in case the desired font isn't found or can't be loaded.

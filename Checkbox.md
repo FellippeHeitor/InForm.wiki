@@ -1,7 +1,7 @@
 Checkboxes allow users to choose settings that are binary in nature (true/false, yes/no, enabled/disabled).
 
 <div align="center">
-<img src="https://www.qb64.org/inform/images/checkbox.png">
+<img src="https://inform.qb64.org/images/checkbox.png">
 </div>
 
 The user is presented with a box that is either empty or checked followed by a label indicating the setting that is being edited.

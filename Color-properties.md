@@ -1,7 +1,7 @@
 The color properties hold _UNSIGNED LONG values representing the _RGB32 color that will be used to print a control's [[caption]] or [[text]]. You can also pass color values using hexadecimal values (using the prefix &H) directly.
 
 <div align="center">
-<img src="https://www.qb64.org/inform/images/mixer.png">
+<img src="https://inform.qb64.org/images/mixer.png">
 </div>
 
 ## Foreground and background

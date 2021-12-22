@@ -1,7 +1,7 @@
 TextBox controls are used to receive text input from the user.
 
 <div align="center">
-<img src="https://www.qb64.org/inform/images/textbox.png">
+<img src="https://inform.qb64.org/images/textbox.png">
 </div>
 
 With the [[PasswordField]] property you can hide the text typed by the user using Unicode character ● (UTF-8 e2978f).

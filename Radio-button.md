@@ -1,7 +1,7 @@
 Radio buttons allow users to choose an option in a group.
 
 <div align="center">
-<img src="https://www.qb64.org/inform/images/radio.png">
+<img src="https://inform.qb64.org/images/radio.png">
 </div>
 
 The user is presented with a circle that is either empty or checked followed by a label indicating the setting that is being edited.

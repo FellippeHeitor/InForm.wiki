@@ -1,7 +1,7 @@
 MenuBar and MenuItem controls provide an easy way to add a menu system to your program.
 
 <div align="center">
-<img src="https://www.qb64.org/inform/images/menubar.png">
+<img src="https://inform.qb64.org/images/menubar.png">
 </div>
 
 To add a new MenuBar item, either go to Insert menu and choose "Menu Bar" or right-click your form and choose "Add menu bar control". After the menu bar has been created, you can continue adding new items directly on the preview, by clicking the empty space next to the last menu bar item.
@@ -18,7 +18,7 @@ Menus fonts and colors are based on the main form, so they will change according
 * Menu items can be grouped and have bullets (like RadioButton controls). Set the MarkerStyle to Bullet (from CheckMark) and set the value to true.
 ** If a menu item contains an image icon, it'll not be shown when the item is "checked", so these are mutually exclusive properties.
 <div align="center">
-<img src="https://www.qb64.org/inform/images/menuitems.png">
+<img src="https://inform.qb64.org/images/menuitems.png">
 </div>
 
 * The last menu item can be aligned to the right on the menu bar. Just select it and choose "Right" in the "Text align" drop-down list.

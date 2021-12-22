@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://www.qb64.org/inform/images/tooltip.png">
+<img src="https://inform.qb64.org/images/tooltip.png">
 </div>
 
 Tool tips are shown when the user hovers a control for longer than the preset time span and are used to give brief explanations of controls' assignments. They are accessible via an array of variable width STRINGs, using the control's ID:

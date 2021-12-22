@@ -1,7 +1,7 @@
 A ProgressBar control presents the user with a visual indication of the progress of an on-going task. Set its [[Min]] and [[Max]] properties and then update its [[Value]] property at runtime.
 
 <div align="center">
-<img src="https://www.qb64.org/inform/images/progressbar.png">
+<img src="https://inform.qb64.org/images/progressbar.png">
 </div>
 
 If you set its ShowPercentage property to True, you can have the control's Caption property show in the bar's area. You embed the actual percentage by using the placeholder **\\#**.

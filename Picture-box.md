@@ -1,7 +1,7 @@
 A PictureBox control can be used to display a static image file on a form. Alternatively, you can use a PictureBox control as a drawing surface.
 
 <div align="center">
-<img src="https://www.qb64.org/inform/images/picturebox.png">
+<img src="https://inform.qb64.org/images/picturebox.png">
 </div>
 
 A PictureBox control will mantain a loaded image's aspect ratio if resized by the corner handles.
